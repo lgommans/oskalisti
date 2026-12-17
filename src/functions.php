@@ -3,7 +3,7 @@
 		global $dbconnection, $dbhost, $dbuser, $dbpass, $dbname;
 
 		$dbconnection = new mysqli($dbhost, $dbuser, $dbpass, $dbname);
-		if ($dbconnection->connection_error) {
+		if ($dbconnection->connect_error) {
 			die('Could not connect to database.');
 		}
 

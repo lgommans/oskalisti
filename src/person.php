@@ -190,6 +190,7 @@
 			$R_U_sure_strike = ($struck ? tr('Are you sure to unstrike this') : tr('Are you sure to strike this'));
 			$struckState_int = ($struck ? 1 : 0);
 
+			$deletewishbtn = '';
 			if ($_SESSION['isadmin'] === true || $row['added_by'] == $_SESSION['userid']) {
 				$Delete = tr('Delete');
 				$deletewishbtn = "
@@ -238,6 +239,7 @@
 			$added_by_us = ($row['added_by'] == $_SESSION['userid'] ? 1 : 0);
 			$added = "$added_on $added_by: <span style='color: $added_by_color_htmlescaped;'>$added_by_htmlescaped</span><br>";
 
+			$edited = '';
 			if ($row['edited_timestamp'] != null) {
 				$edited_by = tr('Edited by');
 				$edited_on = date('Y-m-d', $row['edited_timestamp']);
